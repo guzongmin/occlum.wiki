@@ -1,1 +1,1 @@
-# Does a Occlum instance directory correspond to only one binary, or does a Occlum instance directory contain multiple binarys? If yes, do they all belong to the security zone?
+# Q&A
